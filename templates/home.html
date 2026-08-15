@@ -1,0 +1,88 @@
+{% extends 'base.html' %}
+{% block title %}
+Home - Student Management System
+{% endblock %}
+{% block content %}
+<div class="container">
+    <div class="page-header">
+        <h1>Student Dashboard</h1>
+    </div>
+    <div class="row">
+        <div class="col-md-4">
+            <div class="panel panel-primary">
+                <div class="panel-heading">
+                    Total Students
+                </div>
+                <div class="panel-body text-center">
+                    <h2>{{ total_students }}</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="panel panel-success">
+                <div class="panel-heading">
+                    Male Students
+                </div>
+                <div class="panel-body text-center">
+                    <h2>{{ male_students }}</h2>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="panel panel-info">
+                <div class="panel-heading">
+                    Female Students
+                </div>
+                <div class="panel-body text-center">
+                    <h2>{{ female_students }}</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="page-header">
+        <h2>Course Statistics</h2>
+    </div>
+    <div class="row">
+        <div class="col-md-3">
+            <div class="panel panel-primary">
+                <div class="panel-heading">
+                    Python Full Stack
+                </div>
+                <div class="panel-body text-center">
+                    <h3>{{ python_full_stack }}</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="panel panel-success">
+                <div class="panel-heading">
+                    Django
+                </div>
+                <div class="panel-body text-center">
+                    <h3>{{ django_students }}</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="panel panel-info">
+                <div class="panel-heading">
+                    Java
+                </div>
+                <div class="panel-body text-center">
+                    <h3>{{ java_students }}</h3>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="panel panel-warning">
+                <div class="panel-heading">
+                    Data Science
+                </div>
+                <div class="panel-body text-center">
+                    <h3>{{ data_science_students }}</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
